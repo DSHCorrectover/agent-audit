@@ -25,3 +25,15 @@ Run the vector corpus yourself in minutes — CC0/Apache-2.0:
 ## Contact
 **wangguigui@correctover.com** — all communication by email, asynchronously.
 Full service page: https://dshcorrectover.github.io/correctover-recovery-admission/services.html
+
+
+## Engagements (Correctover)
+
+Independent verification engagements, prepaid, invoice-ready, NDA-gated:
+
+- **Sprint Verification — USD 4,800 / repository**: root cause + reproducible POC + three-state dispositions + reconciliation table (2-week sprint). See [CASE-STUDY.md](CASE-STUDY.md).
+- Conformance CI gate (pinned-vector action, silent-flip detection) — quote on request
+- Per-case verdict dossier (dispute / funds / attribution) — quote on request
+- Private-repo patch & ongoing governance (retainer) — quote on request
+
+Every artifact re-derivable without our tooling. Inquiry: wangguigui@correctover.com.
