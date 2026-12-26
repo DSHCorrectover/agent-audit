@@ -26,3 +26,6 @@ This is an exchange, not a standard commercial engagement:
 Fixed vectors + SHA-256 locks, public-source builds, signed CCS receipts (Ed25519, RFC 8785 canonical JSON, hash-chained), retractions stay public. Track record: draft-correctover-ccs rev 12, third-party replay rows from independent operators, upstream fixes credited by maintainers.
 
 Commercial contact: wangguigui@correctover.com
+
+
+**Before scoping, read the 2-page track record**: [CASE-STUDY.md](CASE-STUDY.md) — two public cases (root-cause fix shipped upstream; second-author corpus with two official runs) plus the engagement terms.
