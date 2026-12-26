@@ -31,7 +31,7 @@ Full service page: https://dshcorrectover.github.io/correctover-recovery-admissi
 
 Independent verification engagements, prepaid, invoice-ready, NDA-gated:
 
-- **Sprint Verification — USD 4,800 / repository**: root cause + reproducible POC + three-state dispositions + reconciliation table (2-week sprint). See [CASE-STUDY.md](CASE-STUDY.md).
+- **Sprint Verification — USD 5,000 / repository**: root cause + reproducible POC + three-state dispositions + reconciliation table (2-week sprint). See [CASE-STUDY.md](CASE-STUDY.md).
 - Conformance CI gate (pinned-vector action, silent-flip detection) — quote on request
 - Per-case verdict dossier (dispute / funds / attribution) — quote on request
 - Private-repo patch & ongoing governance (retainer) — quote on request
