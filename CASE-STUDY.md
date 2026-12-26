@@ -37,6 +37,6 @@ Contact: wangguigui@correctover.com · All claims below are re-derivable from pu
 
 ## Engagement (fixed price, prepaid)
 
-**Sprint Verification — USD 4,800.** One repository or protocol surface: independent audit (root cause + reproducible POC + three-state dispositions + reconciliation table), 2-week sprint, deliverables re-derivable without our tooling. Inquiry: open a sprint-inquiry issue or email wangguigui@correctover.com. Rates for ongoing CI-gate / verdict-dossier engagements on request.
+**Sprint Verification — USD 5,000.** One repository or protocol surface: independent audit (root cause + reproducible POC + three-state dispositions + reconciliation table), 2-week sprint, deliverables re-derivable without our tooling. Inquiry: open a sprint-inquiry issue or email wangguigui@correctover.com. Rates for ongoing CI-gate / verdict-dossier engagements on request.
 
 *All artifacts referenced are public; no claim in this document requires trust in us — every number re-runs from pinned sources.*
