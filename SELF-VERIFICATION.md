@@ -39,3 +39,4 @@ be82c7f79b104f0befd16e7e174cff616998fa9bf501d3cb5cf7e4e8e1e14eda  recovery-admis
 - SymCrypt ML-DSA: 3,003/3,003 cross-run agreement (maintainer-tagged)
 - openai/openai-agents-python: session-isolation vector led to fix #6179 (merged 0.26.0)
 - MCP registry census: 42,163 servers, weekly refresh, DOI + government deposit
+- ATDRP second-author corpus (SEP#303): 2 official conformance runs by TruceHQ surfaced 2 checker defects (claim-less records silently graded; duplicate-success-receipt records silently decided) and 5 spec questions, all itemized for the text — [run record](https://github.com/DSHCorrectover/atdrp-second-author-cases#run-record-official-runs-by-trucehq-posted-with-sha256)
